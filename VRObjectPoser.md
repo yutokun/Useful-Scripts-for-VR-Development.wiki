@@ -5,4 +5,7 @@
 
 Inspector 上でオフセットを設定できます。要らない機能のような気もします。
 
+![VRObjectPoser](VRObjectPoser.png)
+
 漢は黙って Quaternion。気が向いたら直します。
+
