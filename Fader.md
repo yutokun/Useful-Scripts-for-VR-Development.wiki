@@ -11,7 +11,7 @@ DOTween をインポートします。
 
 # 使い方
 
-## Inspector 上で
+## Inspector から
 
 ![Fader](Fader.png)
 
@@ -22,12 +22,28 @@ DOTween をインポートします。
 | OnAwake      | Awake 時の動作を選択します。                                 |
 | - Do Nothing | 何もしません                                                 |
 | - FadeIn     | フェードインします                                           |
-| - Faded      | フェードし終わった状態で待機します。目的のタイミングで `FadeIn()` を呼んで下さい。 |
+| - Faded      | 色の乗った状態で待機します。目的のタイミングで `FadeIn()` を呼んで下さい。 |
 
 ## スクリプトから
+
+### フェードをする
 
 ```c#
 fader.FadeIn();
 fader.FadeOut();
+```
+
+### 色を変更する
+
+次回の `FadeOut()` から適用されます。
+
+```c#
+fader.color = Color.blue;
+```
+
+### 時間を変更する
+
+```c#
+fader.duration = 1f;
 ```
 
