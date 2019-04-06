@@ -45,7 +45,7 @@ Tween.Float(start: 0f, end: 10f, duration: 3f, action: result => target = result
 
 ```c#
 /// <summary>
-/// 2秒の Tween を実行後1秒で中止する例
+/// 2秒の Tween を再生開始から1秒で中止する例
 /// </summary>
 IEnumerator Test()
 {
