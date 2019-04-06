@@ -3,7 +3,7 @@
 # 目次
 
 - [Fader](Fader) - プラットフォームによらず、フェードイン・アウトを行うポストエフェクト
-- Pointer - ハンドコントローラーによるポイント&クリック
+- [Pointer](Pointer) - ハンドコントローラーによるポイント&クリック
 - PrefabTester - 大量の Prefab をハンドコントローラー操作でテスト
 - ScreenshotCapturer - 任意のサイズでのスクリーンショットを作成（ストア用画像が欲しいときとか用）
 - SkyboxChanger - Skybox 変更時に IBL も更新
