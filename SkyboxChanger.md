@@ -8,7 +8,7 @@
 
 ReflectionProbe (IBL) を焼きます。
 
-Reflection Probe (IBL) のインポート設定を **Read/Write Enabled** と **RGB 16bit（Automatic 以外）** にします。
+Reflection Probe (IBL) のインポート設定を **Read/Write Enabled** と **RGB 24 bit** にします。
 
 ![SkyboxChanger-Readable](SkyboxChanger-Readable.png)
 
