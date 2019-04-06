@@ -16,7 +16,7 @@
 
 **Hud** に TextMesh Pro を指定しておくと、プレハブ名と個数が表示されます。
 
-![HUD](PrefabTester - HUD.png)
+![HUD](PrefabTester-HUD.png)
 
 # 使い方
 
