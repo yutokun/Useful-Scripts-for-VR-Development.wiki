@@ -17,11 +17,31 @@
 
 ## クリック対象のオブジェクト
 
-Pointer は、IPointable を継承したオブジェクトをクリック可能にします。
-目的に応じて `public class Button : IPointable` 等を作成すると、
+Pointer は、IPointable を継承した**コライダー付きの**オブジェクトをクリック可能にします。
+目的に応じて `public class Button : IPointable` 等を作成すると、次のようなの処理を定義することができます。
 
 - ポインターが当たった時
 - クリックされたとき
 - ポインターが外れた時
 
-の処理を定義することができます。
+```c#
+using UnityEngine;
+
+public class PointingTester : MonoBehaviour, IPointable
+{
+	public void Point()
+	{
+		Debug.Log("ポインターが当たった");
+	}
+
+	public void UnPoint()
+	{
+		Debug.Log("ポインターが外れた");
+	}
+
+	public void Click()
+	{
+		Debug.Log("クリックされた");
+	}
+}
+```
