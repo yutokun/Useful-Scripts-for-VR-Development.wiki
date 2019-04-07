@@ -19,5 +19,4 @@
 
 ## Oculus プラットフォーム用
 
-- OculusEntitlementChecker - エンタイトルメントチェック
 - [VRObjectPoser](VRObjectPoser) - 3台目の Oculus Touch の姿勢を反映させる
