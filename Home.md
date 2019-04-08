@@ -9,7 +9,7 @@
 - [SkyboxChanger](SkyboxChanger) - Skybox 変更時に IBL も更新
 - [SmoothFollow](SmoothFollow) - 遅延追従
 - [Tween](Tween) - 拡張メソッドによる Tween ライブラリ
-- XRInitializer - VR 向けの基本設定を行う
+- [XRInitializer](XRInitializer) - VR 向けの基本設定を行う
 - XRLocomotion - ハンドコントローラーで簡易な移動・回転
 
 ## エディタ拡張
