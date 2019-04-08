@@ -7,7 +7,7 @@
 - [PrefabTester](PrefabTester) - 大量の Prefab をハンドコントローラー操作でテスト
 - [ScreenshotCapturer](ScreenshotCapturer) - 任意のサイズでのスクリーンショットを作成（ストア用画像が欲しいときとか用）
 - [SkyboxChanger](SkyboxChanger) - Skybox 変更時に IBL も更新
-- SmoothFollow - 遅延追従
+- [SmoothFollow](SmoothFollow) - 遅延追従
 - [Tween](Tween) - 拡張メソッドによる Tween ライブラリ
 - XRInitializer - VR 向けの基本設定を行う
 - XRLocomotion - ハンドコントローラーで簡易な移動・回転
