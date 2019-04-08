@@ -10,9 +10,9 @@
 
 | 項目            | 内容                                                        |
 | --------------- | ----------------------------------------------------------- |
-| Follow Target   | 自分にコピーする元の Transform                              |
+| Follow Target   | 追従対象。                                                  |
 | Follow Factor   | 追従力。0で停止し、1でぴったり Follow Target に追従します。 |
-| Follow Position | 位置追従を行う                                              |
-| Position Offset | Follow Target の位置からのオフセット                        |
-| Follow Rotation | ｋ回転追従を行う                                            |
-| Rotation Offset | Follow Target の回転からのオフセット                        |
+| Follow Position | 位置追従を行う。                                            |
+| Position Offset | Follow Target の位置からのオフセット。                      |
+| Follow Rotation | 回転追従を行う。                                            |
+| Rotation Offset | Follow Target の回転からのオフセット。                      |
